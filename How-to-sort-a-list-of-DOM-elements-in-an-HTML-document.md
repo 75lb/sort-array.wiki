@@ -2,13 +2,13 @@
     
     a. From an ECMAScript Module
 
-    ```
+    ```js
     import sortArray from './node_modules/sort-array/dist/index.mjs'
     ```
 
     b. The old-fashioned way
 
-    ```
+    ```js
     import sortArray from './node_modules/sort-array/dist/index.mjs'
     ```
 
@@ -22,7 +22,7 @@
 
 3. Sort a DOM elements children
   
-    ```
+    ```js
     sortElementChildren($('ul'), {
       by: 'textContent',
       order: 'desc'
