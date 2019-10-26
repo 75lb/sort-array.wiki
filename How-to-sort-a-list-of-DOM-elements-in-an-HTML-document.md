@@ -1,4 +1,4 @@
-1. Load sort-array 
+1. Load sort-array
     
     a. From an ECMAScript Module
 
@@ -6,10 +6,10 @@
     import sortArray from './node_modules/sort-array/dist/index.mjs'
     ```
 
-    b. The old-fashioned way
+    b. The old-fashioned way (adds `window.sortArray`)
 
-    ```js
-    import sortArray from './node_modules/sort-array/dist/index.mjs'
+    ```html
+    <script nomodule src="./node_modules/sort-array/dist/index.js"></script>
     ```
 
 2. Define this function
