@@ -15,15 +15,15 @@
 2. Define this function
 
     ```js
-    function sortChildren (el, sortOptions) {
+    function sortElementChildren (el, sortOptions) {
       sortArray([...el.children], sortOptions).map(child => el.appendChild(child))
     }
     ```
 
-3. Sort a DOM element
+3. Sort a DOM elements children
   
     ```
-    sortChildren($('ul'), {
+    sortElementChildren($('ul'), {
       by: 'textContent',
       order: 'desc'
     })
