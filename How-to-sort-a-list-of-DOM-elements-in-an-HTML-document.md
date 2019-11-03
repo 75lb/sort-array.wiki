@@ -1,12 +1,14 @@
-1. Load sort-array
+This example sorts a DOM element's children in-place. It is fast and doesn't destroy the existing state (e.g. whether an `<option>` element is selected or not) of the items being sorted.
+
+1. In your web application, load sort-array.
     
-    a. From an ECMAScript Module
+    a. Import the ECMAScript Module.
 
     ```js
     import sortArray from './node_modules/sort-array/dist/index.mjs'
     ```
 
-    b. The old-fashioned way (adds `window.sortArray`)
+    b. The old-fashioned way (adds `window.sortArray`).
 
     ```html
     <script nomodule src="./node_modules/sort-array/dist/index.js"></script>
@@ -20,7 +22,7 @@
     }
     ```
 
-3. Sort a DOM elements children
+3. Sort a DOM element's children, for example the `<li>` children of a `<ul>` element.
   
     ```js
     sortElementChildren($('ul'), {
