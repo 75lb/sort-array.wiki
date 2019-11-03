@@ -1,4 +1,4 @@
-This example sorts a DOM element's children in-place. It is fast and doesn't destroy the existing state (e.g. whether an `<option>` element is selected or not) of the items being sorted.
+This example sorts a DOM element's children in-place. It is fast and doesn't destroy the state (e.g. whether an `<option>` element is selected or not) of items being sorted.
 
 1. In your web application, load sort-array.
     
