@@ -8,7 +8,6 @@ I managed to do this like this:
  ```
 sortArray(list, {
     by: "source",
-    order,
     computed: {
       total: source => (source === "Unlinked" ? 1 : 0),
     },
