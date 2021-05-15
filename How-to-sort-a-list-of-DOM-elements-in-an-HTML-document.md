@@ -25,7 +25,8 @@ This example sorts a DOM element's children in-place. It is fast and doesn't des
 3. Sort a DOM element's children, for example the `<li>` children of a `<ul>` element.
   
     ```js
-    sortElementChildren($('ul'), {
+    const ul = document.querySelector('ul')
+    sortElementChildren(ul, {
       by: 'textContent',
       order: 'desc'
     })
